@@ -1,0 +1,11 @@
+time,frame,event_type,track_id,object_class,confidence,zone,direction,source,x1,y1,x2,y2,recognized_count,incoming_count,outgoing_count,warehouse_stock
+02:28:29,205,movement_detected,3,load_unit,0.2374,control_zone,out,anylogic_chrome,178,477,203,498,1,0,1,0
+02:28:30,206,movement_detected,1,load_unit,0.3575,control_zone,out,anylogic_chrome,151,472,166,489,2,0,2,0
+02:28:50,429,movement_detected,0,load_unit,0.2091,control_zone,in,anylogic_chrome,629,585,655,610,3,1,2,1
+02:28:50,436,movement_detected,1,load_unit,0.3158,control_zone,in,anylogic_chrome,637,586,661,609,4,2,2,2
+02:28:57,514,movement_detected,0,load_unit,0.2736,control_zone,out,anylogic_chrome,190,472,201,491,5,2,3,1
+02:29:00,537,movement_detected,0,load_unit,0.6062,control_zone,in,anylogic_chrome,721,586,746,609,6,3,3,2
+02:29:00,537,movement_detected,1,load_unit,0.4657,control_zone,out,anylogic_chrome,0,480,9,495,7,3,4,1
+02:29:00,544,movement_detected,1,load_unit,0.864,control_zone,in,anylogic_chrome,686,580,730,609,8,4,4,2
+02:29:02,565,movement_detected,0,load_unit,0.7982,control_zone,out,anylogic_chrome,22,473,35,491,9,4,5,1
+02:29:09,640,movement_detected,0,load_unit,0.7905,control_zone,in,anylogic_chrome,645,586,673,609,10,5,5,2

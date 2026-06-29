@@ -1,0 +1,12 @@
+{
+  "selected_epoch": 49,
+  "selection_rule": "best metrics/mAP50(B)",
+  "mAP50_percent": 97.82,
+  "mAP50_95_percent": 84.21,
+  "precision_percent": 96.24,
+  "recall_percent": 90.1,
+  "val_box_loss": 0.549,
+  "dataset_total": 516,
+  "train_val_test": "412 / 77 / 27",
+  "class": "load_unit"
+}

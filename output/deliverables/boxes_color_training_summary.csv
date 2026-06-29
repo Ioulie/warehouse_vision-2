@@ -1,0 +1,2 @@
+model_file,classes,epochs,best_mAP50_epoch,best_mAP50_percent,best_mAP50_epoch_mAP50_95_percent,best_mAP50_epoch_precision_percent,best_mAP50_epoch_recall_percent,best_mAP50_95_epoch,best_mAP50_95_percent,last_epoch,last_mAP50_percent,last_mAP50_95_percent,last_precision_percent,last_recall_percent,recommended_confidence
+models/warehouse_boxes_color_yolo11n.pt,"['box_red', 'box_yellow', 'box_blue', 'box_green']",80,58,93.29,72.32,89.51,85.82,78,74.47,80,92.8,74.44,92.58,83.76,0.45

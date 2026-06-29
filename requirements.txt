@@ -1,0 +1,9 @@
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pandas>=2.0.0
+PyYAML>=6.0.0
+mss>=9.0.0
+torch>=2.2.0
+lap>=0.5.12
+pyobjc-framework-Quartz>=10.0; platform_system == "Darwin"

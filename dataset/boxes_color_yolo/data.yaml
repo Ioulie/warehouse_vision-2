@@ -1,0 +1,10 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: box_red
+  1: box_yellow
+  2: box_blue
+  3: box_green

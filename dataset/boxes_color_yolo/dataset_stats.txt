@@ -1,0 +1,5 @@
+classes=['box_red', 'box_yellow', 'box_blue', 'box_green']
+total=600
+train=480
+val=90
+test=30

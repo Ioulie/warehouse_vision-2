@@ -1,0 +1,2 @@
+selected_epoch,selection_rule,mAP50_percent,mAP50_95_percent,precision_percent,recall_percent,val_box_loss,dataset_total,train_val_test,class
+49,best metrics/mAP50(B),97.82,84.21,96.24,90.1,0.549,516,412 / 77 / 27,load_unit

@@ -1,0 +1,47 @@
+РЕЗУЛЬТАТЫ ОБУЧЕНИЯ YOLO11n — AnyLogic Warehouse
+=================================================
+
+МОДЕЛЬ
+  Архитектура : YOLO11n (nano)
+  Файл весов  : warehouse_yolo11n.pt
+  Класс       : load_unit (грузовые единицы склада)
+
+ДАТАСЕТ
+  classes=['load_unit']
+total=516
+train=412
+val=77
+test=27
+
+ПАРАМЕТРЫ ОБУЧЕНИЯ
+  Epochs  : 60
+  imgsz   : 640
+  batch   : -1 (автоподбор, L4 GPU)
+  device  : CUDA L4
+
+МЕТРИКИ (лучшая эпоха по mAP50, epoch 49)
+  mAP50      : 0.9782  (97.8%)
+  mAP50-95   : 0.8421  (84.2%)
+  Precision  : 0.9624  (96.2%)
+  Recall     : 0.9010  (90.1%)
+
+ЖУРНАЛ СОБЫТИЙ (текущая сессия)
+  Всего событий : 10
+  Поступление   : 5
+  Отгрузка      : 5
+
+ФАЙЛЫ
+  results.png                  — кривые обучения (loss, mAP)
+  confusion_matrix.png         — матрица ошибок
+  confusion_matrix_normalized.png
+  BoxPR_curve.png              — Precision-Recall кривая
+  BoxF1_curve.png              — F1-кривая
+  BoxP_curve.png / BoxR_curve.png
+  labels.jpg                   — распределение объектов в датасете
+  train_batch0.jpg             — примеры обучающих кадров с разметкой
+  val_batch0_labels.jpg        — ground truth валидации
+  val_batch0_pred.jpg          — предсказания на валидации
+  events.csv                   — журнал событий цифрового двойника
+  detections.csv               — все детекции за сессию
+  annotated_simulation.mp4     — видео с аннотациями
+  warehouse_yolo11n.pt         — обученная модель

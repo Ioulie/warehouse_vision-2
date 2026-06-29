@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+output/events/*.csv
+output/events/*.json
+output/detections/*.csv
+output/videos/*.mp4
+output/screenshots/*.png
+output/frames/*.png
+models/*.pt

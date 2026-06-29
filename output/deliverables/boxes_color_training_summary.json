@@ -1,0 +1,23 @@
+{
+  "model_file": "models/warehouse_boxes_color_yolo11n.pt",
+  "classes": [
+    "box_red",
+    "box_yellow",
+    "box_blue",
+    "box_green"
+  ],
+  "epochs": 80,
+  "best_mAP50_epoch": 58,
+  "best_mAP50_percent": 93.29,
+  "best_mAP50_epoch_mAP50_95_percent": 72.32,
+  "best_mAP50_epoch_precision_percent": 89.51,
+  "best_mAP50_epoch_recall_percent": 85.82,
+  "best_mAP50_95_epoch": 78,
+  "best_mAP50_95_percent": 74.47,
+  "last_epoch": 80,
+  "last_mAP50_percent": 92.8,
+  "last_mAP50_95_percent": 74.44,
+  "last_precision_percent": 92.58,
+  "last_recall_percent": 83.76,
+  "recommended_confidence": 0.45
+}

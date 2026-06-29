@@ -1,0 +1,94 @@
+model:
+  # При первом запуске проект попробует скачать yolo11n.pt и положить его в models/.
+  path: "models/warehouse_yolo11n.pt"
+  confidence: 0.20
+  iou: 0.45
+  device: "auto"
+  # Оставьте пустой список, чтобы отображать все классы COCO.
+  # Для демонстрации склада можно оставить все объекты или указать, например: ["person", "truck", "car", "suitcase", "backpack"]
+  allowed_classes: ["load_unit"]
+
+capture:
+  # Основной сценарий проекта: захват области экрана, где открыта 3D-симуляция AnyLogic в Chrome.
+  source_type: "chrome"
+  window_title_keywords:
+    - "AnyLogic"
+    - "Distribution Center"
+    - "Chrome"
+    - "localhost"
+
+  # Резервная область экрана. Ее можно менять под свое окно Chrome.
+  fallback_region:
+    x: 100
+    y: 100
+    width: 1280
+    height: 720
+
+vision:
+  # Рабочая область сцены после захвата окна AnyLogic.
+  # Верхнее меню и нижняя панель управления не попадают в YOLO, видео и скриншоты.
+  scene_roi:
+    enabled: true
+    x1_percent: 0.00
+    y1_percent: 0.10
+    x2_percent: 1.00
+    y2_percent: 0.74
+
+  activity_filter:
+    enabled: false
+    lookback_frames: 8
+    min_motion_pixels: 10
+    keep_active_frames: 18
+    stale_frames: 120
+
+  # presence: ящик считается по появлению/исчезновению на площадке (буферная зона дока).
+  # lines: старый режим подсчёта по пересечению вертикальных линий ворот.
+  counting_mode: "presence"
+  presence:
+    confirm_frames: 3   # сколько кадров ящик должен продержаться, чтобы считаться прибывшим
+    absent_frames: 15   # сколько кадров ящика нет, чтобы считать его увезённым
+
+  control_zone:
+    x1_percent: 0.12
+    y1_percent: 0.28
+    x2_percent: 0.86
+    y2_percent: 0.90
+    event_lines:
+      # Поступление: объект пересекает входные ворота слева направо.
+      - name: "incoming_gate"
+        orientation: "vertical"
+        position_percent: 0.43
+        start_percent: 0.35
+        end_percent: 0.88
+        direction_positive: "in"
+        direction_negative:
+      # Отгрузка: объект пересекает выходные ворота справа налево.
+      - name: "outgoing_gate"
+        orientation: "vertical"
+        position_percent: 0.62
+        start_percent: 0.35
+        end_percent: 0.88
+        direction_positive:
+        direction_negative: "out"
+
+  # vertical: направление считается по пересечению вертикальной линии слева направо / справа налево.
+  # horizontal: направление считается по пересечению горизонтальной линии сверху вниз / снизу вверх.
+  line_orientation: "vertical"
+  direction_positive: "in"
+  direction_negative: "out"
+  event_cooldown_frames: 45
+
+output:
+  root: "output"
+  save_video: true
+  save_events_csv: true
+  save_events_json: true
+  save_detections_csv: true
+  save_screenshots: true
+  show_window: true
+  video_filename: "annotated_simulation.mp4"
+
+runtime:
+  max_fps: 20
+  resize_width: 1280
+  start_stock: 0

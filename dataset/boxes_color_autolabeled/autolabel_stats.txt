@@ -1,0 +1,6 @@
+images=600
+labeled_images=600
+box_red=3767
+box_yellow=3940
+box_blue=2172
+box_green=2546
