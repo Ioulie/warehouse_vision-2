@@ -9,3 +9,4 @@ output/videos/*.mp4
 output/screenshots/*.png
 output/frames/*.png
 models/*.pt
+диплом/
